@@ -1,0 +1,22 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/.vs/Claude.Test.API
+/bin/Debug/net10.0
+/.claude
+/obj
+/src/Claude.Test.API/bin/Debug/net10.0
+/src/Claude.Test.API/obj
+/src/Claude.Test.API.Application/bin/Debug/net10.0
+/src/Claude.Test.API.Application/obj
+/src/Claude.Test.API.Contracts/bin/Debug/net10.0
+/src/Claude.Test.API.Contracts/obj
+/src/Claude.Test.API.Domain/bin/Debug/net10.0
+/src/Claude.Test.API.Domain/obj/Debug/net10.0
+/src/Claude.Test.API.Domain/obj
+/src/Claude.Test.API.Infrastructure/bin/Debug/net10.0
+/src/Claude.Test.API.Infrastructure/obj/Debug/net10.0
+/src/Claude.Test.API.Infrastructure/obj
+/tests/Claude.Test.API.Tests/bin/Debug/net10.0
+/tests/Claude.Test.API.Tests/obj
