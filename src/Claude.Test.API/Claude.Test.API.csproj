@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="FastEndpoints" Version="7.1.1" />
+    <PackageReference Include="FastEndpoints.Swagger" Version="7.1.1" />
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.1" />
+    <PackageReference Include="Scalar.AspNetCore" Version="2.12.4" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Claude.Test.API.Application\Claude.Test.API.Application.csproj" />
+    <ProjectReference Include="..\Claude.Test.API.Infrastructure\Claude.Test.API.Infrastructure.csproj" />
+    <ProjectReference Include="..\Claude.Test.API.Contracts\Claude.Test.API.Contracts.csproj" />
+  </ItemGroup>
+
+</Project>

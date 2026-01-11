@@ -1,0 +1,6 @@
+@Claude.Test.API_HostAddress = http://localhost:5165
+
+GET {{Claude.Test.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
